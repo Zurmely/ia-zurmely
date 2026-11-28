@@ -11,7 +11,7 @@ Guia de IA em PT-BR, numa página só, pra uma amiga do Gabriel Zurmely que est�
 ## Estrutura
 
 ```
-index.html            página inteira (âncoras: #inicio, #comparativo, #precos, #recursos-ia, #videos,
+index.html            página inteira (âncoras: #inicio, #comparativo, #videos,
                       #ferramentas, #comecando, #guia-*, #termos, #recursos, #fontes)
 assets/css/style.css  estilos (Fraunces + Inter do Google Fonts)
 assets/js/main.js     menu mobile, chips "O que você quer fazer?", bolinhas do carrossel,
@@ -26,9 +26,7 @@ pendências (`pendentes.js`) foi removido. Se aparecer algo pendente de novo, n�
 
 ## Regras de conteúdo que precisam continuar valendo
 
-- Os valores em reais do Claude (≈ R$ 105/mês) e do Grok Bot (≈ R$ 160/mês) são **conta aproximada** (dólar convertido).
-  Sempre aparecem com "≈" e a etiqueta "aprox.", ao lado do preço oficial em US$. Nunca apresentar como preço oficial.
-- Gemini entra com o **Google AI Pro** (R$ 96,99/mês, 5 TB no Google One). Grok Bot entra com o **Premium**.
+- Preços das IAs no comparativo, só em reais e só mensal: Claude Pro R$ 105, Grok Bot Premium R$ 160, ChatGPT Plus R$ 99,90, Gemini Google AI Pro R$ 96,99. Sem “aproximado”, “≈” ou dólar nessa seção.
 - Notas de rodapé: `<sup class="fn"><a href="#fonte-N">` apontam pra lista numerada em `#fontes` (numeração do Writer).
 - Motion: só fade + 16px de subida em 300ms, respeitando `prefers-reduced-motion`. Nada piscando (o Gabriel tem epilepsia).
 
@@ -44,4 +42,4 @@ Só vídeos oficiais dos canais Anthropic/Claude, OpenAI, Google DeepMind, Googl
 
 ## Preços
 
-A página mostra só o preço mensal. Tem uma dica visível: começa no plano mensal; se depois de um mês você não estiver usando, é só cancelar.
+Os preços mensais aparecem nos cards do comparativo. Logo abaixo deles tem uma dica: começa no plano mensal; se depois de um mês você não estiver usando, é só cancelar.

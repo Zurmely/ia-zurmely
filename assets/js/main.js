@@ -1,4 +1,4 @@
-/* ia.zurmely.com: menu, chips, toggle, carrossel, filtros, vídeos e reveal. Sem dependências. */
+/* ia.zurmely.com: menu, chips, carrossel, filtros, vídeos e reveal. Sem dependências. */
 (function () {
   'use strict';
   var $ = function (s, c) { return (c || document).querySelector(s); };
