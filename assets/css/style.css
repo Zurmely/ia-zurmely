@@ -215,6 +215,7 @@ tbody tr:last-child td, tbody tr:last-child th{border-bottom:0}
 .notes{display:grid; gap:12px; margin-top:20px}
 @media (min-width:960px){ .notes{grid-template-columns:1fr 1fr} }
 .note{margin:0; padding:18px 20px; border-radius:16px; background:var(--bg); border:1px solid var(--border); font-size:15px}
+.note--tip{background:#FFF4DC; border-color:#EFD9A6}
 
 /* ---------- videos ---------- */
 .vrow{display:grid; gap:20px}

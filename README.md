@@ -14,8 +14,8 @@ Guia de IA em PT-BR, numa página só, pra uma amiga do Gabriel Zurmely que est�
 index.html            página inteira (âncoras: #inicio, #comparativo, #precos, #recursos-ia, #videos,
                       #ferramentas, #comecando, #guia-*, #recursos, #fontes)
 assets/css/style.css  estilos (Fraunces + Inter do Google Fonts)
-assets/js/main.js     menu mobile, chips "O que você quer fazer?", toggle mensal/anual,
-                      bolinhas do carrossel, filtro de recursos, copiar exercício, vídeos lite, reveal
+assets/js/main.js     menu mobile, chips "O que você quer fazer?", bolinhas do carrossel,
+                      filtro de recursos, copiar exercício, vídeos lite, reveal
 CNAME, favicon.svg, favicon-32.png, apple-touch-icon.png
 ```
 
@@ -37,3 +37,11 @@ pendências (`pendentes.js`) foi removido. Se aparecer algo pendente de novo, n�
 ```
 python3 -m http.server 8765
 ```
+
+## Vídeos
+
+Só vídeos oficiais dos canais Anthropic/Claude, OpenAI, Google DeepMind, Google Antigravity, Cursor e Grok. Miniaturas em `assets/video/`. O iframe só carrega no clique.
+
+## Preços
+
+A página mostra só o preço mensal. Tem uma dica visível pra começar no mensal e não assinar um plano anual logo de cara.

@@ -74,14 +74,6 @@
     });
   });
 
-  /* toggle mensal/anual */
-  var ptable = $('.ptable');
-  $$('.period__b').forEach(function (b) {
-    b.addEventListener('click', function () {
-      $$('.period__b').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
-      ptable.setAttribute('data-period', b.dataset.period);
-    });
-  });
 
   /* filtros de recursos */
   $$('.filters .chip').forEach(function (f) {
