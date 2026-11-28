@@ -341,3 +341,40 @@ tbody tr:last-child td, tbody tr:last-child th{border-bottom:0}
 @media (max-width:719px){ .ptable{min-width:760px} .ptable thead th.corner,.ptable tbody th{width:104px; min-width:104px} }
 .brand{gap:0} .brand__dot{margin-right:8px}
 @media (max-width:959px){ .cards{padding-top:20px} }
+
+/* ----- vibecoding options ----- */
+.vibe-opts{margin:8px 0 36px}
+.opt-grid{display:grid; gap:14px; margin-top:12px}
+@media (min-width:720px){ .opt-grid{grid-template-columns:1fr 1fr} }
+.opt{background:color-mix(in srgb, var(--acc, #7C5CFA) 8%, #fff); border:1px solid color-mix(in srgb, var(--acc, #7C5CFA) 28%, var(--border)); border-radius:16px; padding:18px 18px 16px; box-shadow:0 1px 2px rgba(31,27,22,.04)}
+.opt__name{font-family:var(--serif); font-size:22px; letter-spacing:-.01em; margin:0 0 8px; color:var(--ink, var(--text))}
+.opt p{margin:0 0 .7em; font-size:15.5px}
+.opt p:last-child{margin-bottom:0}
+.opt__links{font-size:14px; font-weight:600}
+.guide-extra{margin-top:36px; padding-top:8px; max-width:720px}
+.guide-extra h4{margin-top:28px}
+.extra-links{font-size:15px}
+code.code{font-family:ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; font-size:.86em; background:#F1EADF; border:1px solid var(--border); border-radius:6px; padding:1px 6px; color:var(--text); display:inline-block; max-width:100%; white-space:nowrap; overflow-x:auto; vertical-align:baseline}
+
+/* ----- MCP ----- */
+.section--mcp{background:linear-gradient(#F6F0E6,#FAF6EF); border-top:1px solid var(--border)}
+.mcp-diagram{margin:36px auto 48px; max-width:720px; padding:20px 16px 16px; background:var(--surface); border:1px solid var(--border); border-radius:var(--r); box-shadow:var(--shadow)}
+.mcp-diagram svg{width:100%; height:auto; display:block; overflow:visible}
+.mcp-diagram .d-box{stroke:#E8E0D4; stroke-width:1.5; fill:#fff}
+.mcp-diagram .d-ai{fill:#FBF7F2; stroke:#E8E0D4}
+.mcp-diagram .d-mcp{fill:#E2553A; stroke:#C2412A}
+.mcp-diagram .d-app{fill:#F4FAF7; stroke:#C4E3D5}
+.mcp-diagram text{font-family:var(--sans); font-size:15px; font-weight:600; fill:#1F1B16}
+.mcp-diagram .d-mcp-t{fill:#fff; font-family:var(--serif); font-size:28px; font-weight:600}
+.mcp-diagram .d-mcp-s{fill:#FAD9D2; font-size:12px; font-weight:600; letter-spacing:.04em; text-transform:uppercase}
+.mcp-diagram .d-line{stroke:#1F1B16; stroke-width:1.75; opacity:.45}
+.mcp-diagram .d-arrow{fill:#1F1B16; opacity:.45}
+.mcp-diagram figcaption{margin:14px 8px 0; font-size:15px; color:var(--muted); text-align:center}
+.mcp-ex{margin:0 0 1em; padding-left:1.15em}
+.mcp-ex li{margin-bottom:8px}
+.mcp-prose h3{margin-top:36px}
+@media (max-width:859px){
+  .nav__menu a{padding:8px 10px}
+}
+
+/* stacked diagram label for very narrow if needed — svg scales */
