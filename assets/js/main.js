@@ -22,7 +22,7 @@
   if ('IntersectionObserver' in window) {
     var links = {};
     $$('#menu a').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
-    var map = { inicio: 'inicio', comparativo: 'comparativo', ferramentas: 'comparativo', comecando: 'comecando', termos: 'termos', recursos: 'recursos' };
+    var map = { inicio: 'inicio', comparativo: 'comparativo', ferramentas: 'comparativo', comecando: 'comecando', termos: 'termos', skills: 'skills', recursos: 'recursos' };
     var io = new IntersectionObserver(function (es) {
       es.forEach(function (en) {
         if (!en.isIntersecting) return;
@@ -87,9 +87,40 @@
   /* copiar exercício */
   $$('.copy').forEach(function (b) {
     b.addEventListener('click', function () {
-      var txt = document.getElementById(b.dataset.copy).textContent;
-      var done = function () { b.textContent = 'Copiado ✓'; setTimeout(function () { b.textContent = 'Copiar texto'; }, 2000); };
+      var el = document.getElementById(b.dataset.copy);
+      if (!el) return;
+      var txt = el.textContent;
+      var orig = b.textContent;
+      var done = function () { b.textContent = 'Copiado ✓'; setTimeout(function () { b.textContent = orig; }, 2000); };
       if (navigator.clipboard) navigator.clipboard.writeText(txt).then(done, function () {}); 
+    });
+  });
+
+  /* abas: Skills por ferramenta, teclado (setas, Home, End) */
+  $$('[data-tabs]').forEach(function (root) {
+    var tabs = $$('[role="tab"]', root);
+    var panels = $$('[role="tabpanel"]', root);
+    function select(tab, focus) {
+      tabs.forEach(function (t) {
+        var on = t === tab;
+        t.setAttribute('aria-selected', String(on));
+        t.tabIndex = on ? 0 : -1;
+      });
+      panels.forEach(function (p) { p.hidden = p.id !== tab.getAttribute('aria-controls'); });
+      if (focus) tab.focus();
+    }
+    tabs.forEach(function (tab, i) {
+      tab.addEventListener('click', function () { select(tab, false); });
+      tab.addEventListener('keydown', function (e) {
+        var next = -1;
+        if (e.key === 'ArrowRight' || e.key === 'ArrowDown') next = (i + 1) % tabs.length;
+        else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') next = (i - 1 + tabs.length) % tabs.length;
+        else if (e.key === 'Home') next = 0;
+        else if (e.key === 'End') next = tabs.length - 1;
+        if (next < 0) return;
+        e.preventDefault();
+        select(tabs[next], true);
+      });
     });
   });
 

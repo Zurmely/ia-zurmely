@@ -48,6 +48,7 @@
         <li><a href="#comparativo">Comparar IAs</a></li>
         <li><a href="#comecando">Guias</a></li>
         <li><a href="#termos">Termos</a></li>
+        <li><a href="#skills">Skills</a></li>
         <li><a href="#recursos">Recursos</a></li>
       </ul>
     </nav>
@@ -571,6 +572,351 @@
   </div>
 </section>
 
+<section class="section section--skills" id="skills" aria-labelledby="skills-t">
+  <div class="wrap">
+    <header class="s-head">
+      <p class="label">Salvar o que você repete</p>
+      <h2 id="skills-t">Skills, Comandos e Regras</h2>
+      <p class="s-head__lede">Depois de um tempo usando IA, você começa a repetir as mesmas instruções: “responde em português”, “resume nesse formato”, “usa esse jeito de escrever”. Skills, comandos e regras são três formas de salvar isso pra não ter que digitar de novo. Cada uma serve pra uma situação.</p>
+    </header>
+
+    <div class="concept-grid">
+      <article class="concept reveal">
+        <p class="mini-h">Regra</p>
+        <h3>Fica sempre na mesa</h3>
+        <p>Uma instrução que fica sempre na mesa. A ferramenta carrega a regra no começo da conversa, sem você pedir.<sup class="fn"><a href="#fonte-69" aria-label="Fonte 69">69</a></sup></p>
+        <p class="concept__when"><span class="label">Quando usar</span> É uma preferência que vale sempre (“responde em português”, “usa 2 espaços”).</p>
+        <p class="concept__link"><a href="https://cursor.com/docs/rules" target="_blank" rel="noopener">Regras no Cursor<span class="sr-only"> (abre em nova aba)</span></a></p>
+      </article>
+      <article class="concept reveal">
+        <p class="mini-h">Skill</p>
+        <h3>Um passo a passo sob demanda</h3>
+        <p>Uma pasta com um arquivo chamado <code class="code">SKILL.md</code>, que tem um nome, uma descrição e o passo a passo de uma tarefa. A IA lê só o nome e a descrição de cada skill e abre o resto quando a tarefa pede. Por isso dá pra ter muitas skills sem encher a conversa. O formato se chama Agent Skills e é um padrão aberto, usado por várias ferramentas.<sup class="fn"><a href="#fonte-70" aria-label="Fonte 70">70</a></sup></p>
+        <p class="concept__when"><span class="label">Quando usar</span> É um passo a passo que você repete e que só importa de vez em quando.</p>
+        <p class="concept__link"><a href="https://agentskills.io" target="_blank" rel="noopener">Agent Skills<span class="sr-only"> (abre em nova aba)</span></a></p>
+      </article>
+      <article class="concept reveal">
+        <p class="mini-h">Comando</p>
+        <h3>Um atalho com barra</h3>
+        <p>Um atalho que você digita com barra, tipo <code class="code">/compact</code>. Uma parte vem pronta na ferramenta (no Claude Code, <code class="code">/help</code> e <code class="code">/compact</code>, por exemplo). A outra parte você mesmo cria.<sup class="fn"><a href="#fonte-71" aria-label="Fonte 71">71</a></sup></p>
+        <p class="concept__when"><span class="label">Quando usar</span> Você quer disparar algo na hora, digitando <code class="code">/nome</code>.</p>
+        <p class="concept__link"><a href="https://code.claude.com/docs/en/commands" target="_blank" rel="noopener">Comandos do Claude Code<span class="sr-only"> (abre em nova aba)</span></a></p>
+      </article>
+    </div>
+
+    <div class="prose skills-prose reveal">
+      <p>Os comandos que você cria estão virando skills. No Claude Code, os comandos personalizados foram unidos às skills, e os arquivos antigos continuam funcionando.<sup class="fn"><a href="#fonte-72" aria-label="Fonte 72">72</a></sup> No Cursor, o <code class="code">/migrate-to-skills</code> converte os comandos antigos.<sup class="fn"><a href="#fonte-75" aria-label="Fonte 75">75</a></sup> No Codex, os custom prompts estão marcados como obsoletos, com a indicação de usar skills.<sup class="fn"><a href="#fonte-78" aria-label="Fonte 78">78</a></sup> No Antigravity, os workflows estão obsoletos, e toda skill vira um comando <code class="code">/nome</code>.<sup class="fn"><a href="#fonte-82" aria-label="Fonte 82">82</a><a href="#fonte-83" aria-label="Fonte 83">83</a></sup> O Gemini CLI ainda tem comandos próprios, em arquivos <code class="code">.toml</code>.<sup class="fn"><a href="#fonte-80" aria-label="Fonte 80">80</a></sup> <a href="https://geminicli.com/docs/cli/custom-commands/" target="_blank" rel="noopener">Comandos personalizados do Gemini CLI<span class="sr-only"> (abre em nova aba)</span></a></p>
+      <p>O Antigravity resume assim: regra pra restrição que vale sempre, skill pra tarefa de vários passos. A doc do Claude Code diz a mesma coisa de outro jeito: quando um pedaço do seu arquivo de instruções virou procedimento em vez de fato, vira skill.<sup class="fn"><a href="#fonte-81" aria-label="Fonte 81">81</a><a href="#fonte-72" aria-label="Fonte 72">72</a></sup> <a href="https://antigravity.google/docs/rules" target="_blank" rel="noopener">Regras e skills no Antigravity<span class="sr-only"> (abre em nova aba)</span></a></p>
+    </div>
+
+    <div class="block reveal" id="agents-md">
+      <div class="block__head">
+        <div>
+          <h3>AGENTS.md</h3>
+          <p>AGENTS.md é um arquivo de texto na raiz do projeto com as regras pra IA de programação: como instalar, como rodar os testes, o estilo do código. O site do formato chama de “README pra agentes”.<sup class="fn"><a href="#fonte-91" aria-label="Fonte 91">91</a></sup> <a href="https://agents.md/" target="_blank" rel="noopener">agents.md<span class="sr-only"> (abre em nova aba)</span></a></p>
+        </div>
+      </div>
+      <p>Cada ferramenta tem o seu arquivo próprio, e nem todas leem o AGENTS.md do mesmo jeito:</p>
+      <div class="tscroll" tabindex="0" role="region" aria-label="Como cada ferramenta lê o AGENTS.md, rola na horizontal">
+        <table class="atable">
+          <caption class="sr-only">Arquivo próprio de cada ferramenta e se ela lê o AGENTS.md</caption>
+          <thead>
+            <tr>
+              <th scope="col" class="corner">Ferramenta</th>
+              <th scope="col">Arquivo próprio</th>
+              <th scope="col">Lê o AGENTS.md?</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row"><img class="ai-logo" src="assets/logos/claude.svg" width="20" height="20" alt="" aria-hidden="true"> Claude Code</th>
+              <td><code class="code">CLAUDE.md</code> (e <code class="code">.claude/rules/</code>)</td>
+              <td class="st st--p"><span class="st__badge"><span class="st__icon" aria-hidden="true">◐</span><span class="st__word">Parcial</span></span><span class="st__txt">Sim, direto, quando não existe CLAUDE.md. Com CLAUDE.md, lê só ele.</span></td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="ai-dot" style="--brand:#7C5CFA" aria-hidden="true"></span> Cursor</th>
+              <td><code class="code">.cursor/rules/</code></td>
+              <td class="st st--y"><span class="st__badge"><span class="st__icon" aria-hidden="true">✓</span><span class="st__word">Sim</span></span><span class="st__txt">Sim, na raiz e nas subpastas.</span></td>
+            </tr>
+            <tr>
+              <th scope="row"><img class="ai-logo" src="assets/logos/chatgpt.svg" width="20" height="20" alt="" aria-hidden="true"> Codex</th>
+              <td><code class="code">AGENTS.md</code></td>
+              <td class="st st--y"><span class="st__badge"><span class="st__icon" aria-hidden="true">✓</span><span class="st__word">Sim</span></span><span class="st__txt">Sim, é o arquivo dele.</span></td>
+            </tr>
+            <tr>
+              <th scope="row"><img class="ai-logo" src="assets/logos/gemini.svg" width="20" height="20" alt="" aria-hidden="true"> Gemini CLI</th>
+              <td><code class="code">GEMINI.md</code></td>
+              <td class="st st--p"><span class="st__badge"><span class="st__icon" aria-hidden="true">◐</span><span class="st__word">Parcial</span></span><span class="st__txt">Só se você configurar.</span></td>
+            </tr>
+            <tr>
+              <th scope="row"><img class="ai-logo" src="assets/logos/gemini.svg" width="20" height="20" alt="" aria-hidden="true"> Antigravity</th>
+              <td><code class="code">GEMINI.md</code> e <code class="code">.agents/rules/</code></td>
+              <td class="st st--y"><span class="st__badge"><span class="st__icon" aria-hidden="true">✓</span><span class="st__word">Sim</span></span><span class="st__txt">Sim, lê AGENTS.md e GEMINI.md.</span></td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="ai-dot" style="--brand:#1F1B16" aria-hidden="true"></span> Grok Bot (app)</th>
+              <td>Nenhum arquivo de projeto na documentação</td>
+              <td class="st st--n"><span class="st__badge"><span class="st__icon" aria-hidden="true">—</span><span class="st__word">Não</span></span><span class="st__txt">A documentação do app não fala disso. O Grok Build, ferramenta de terminal da xAI, lê AGENTS.md.</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-fn muted">Fontes: <a href="https://code.claude.com/docs/en/memory" target="_blank" rel="noopener">Claude Code, memória e AGENTS.md<span class="sr-only"> (abre em nova aba)</span></a><sup class="fn"><a href="#fonte-73" aria-label="Fonte 73">73</a></sup>, <a href="https://cursor.com/docs/rules" target="_blank" rel="noopener">Cursor, regras<span class="sr-only"> (abre em nova aba)</span></a><sup class="fn"><a href="#fonte-69" aria-label="Fonte 69">69</a></sup>, <a href="https://developers.openai.com/codex/guides/agents-md" target="_blank" rel="noopener">Codex, AGENTS.md<span class="sr-only"> (abre em nova aba)</span></a><sup class="fn"><a href="#fonte-77" aria-label="Fonte 77">77</a></sup>, <a href="https://geminicli.com/docs/cli/gemini-md/" target="_blank" rel="noopener">Gemini CLI, GEMINI.md<span class="sr-only"> (abre em nova aba)</span></a><sup class="fn"><a href="#fonte-79" aria-label="Fonte 79">79</a></sup>, <a href="https://antigravity.google/docs/rules" target="_blank" rel="noopener">Antigravity, regras<span class="sr-only"> (abre em nova aba)</span></a><sup class="fn"><a href="#fonte-81" aria-label="Fonte 81">81</a></sup>, <a href="https://docs.x.ai/build/features/project-rules" target="_blank" rel="noopener">Grok Build, AGENTS.md<span class="sr-only"> (abre em nova aba)</span></a><sup class="fn"><a href="#fonte-90" aria-label="Fonte 90">90</a></sup>.</p>
+
+      <div class="detail-grid">
+        <div class="detail">
+          <h4>No Claude Code</h4>
+          <p>O Claude Code só lê AGENTS.md sozinho a partir da versão 2.1.277, e só quando não existe CLAUDE.md na pasta (nem acima dela). Se você já tem um CLAUDE.md, a saída é importar o AGENTS.md dentro dele, e aí os dois arquivos ficam em sintonia:<sup class="fn"><a href="#fonte-73" aria-label="Fonte 73">73</a></sup></p>
+          <div class="codebox">
+          <div class="codebox__bar"><span class="label">CLAUDE.md</span><button type="button" class="btn btn--ghost btn--sm copy" data-copy="code-agents-import">Copiar texto</button></div>
+          <pre class="codebox__pre" id="code-agents-import" tabindex="0"><code>@AGENTS.md
+
+## Claude Code
+
+Use o modo de planejamento pra mudanças em src/billing/.</code></pre>
+        </div>
+        </div>
+        <div class="detail">
+          <h4>No Gemini CLI</h4>
+          <p>O Gemini CLI procura <code class="code">GEMINI.md</code> por padrão. Pra ele ler o AGENTS.md, coloque o nome na lista do <code class="code">settings.json</code>:<sup class="fn"><a href="#fonte-79" aria-label="Fonte 79">79</a></sup></p>
+          <div class="codebox">
+          <div class="codebox__bar"><span class="label">settings.json</span><button type="button" class="btn btn--ghost btn--sm copy" data-copy="code-gemini-json">Copiar texto</button></div>
+          <pre class="codebox__pre" id="code-gemini-json" tabindex="0"><code>{
+  &quot;context&quot;: {
+    &quot;fileName&quot;: [&quot;AGENTS.md&quot;, &quot;GEMINI.md&quot;]
+  }
+}</code></pre>
+        </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="block reveal" id="criar-skill">
+      <div class="block__head">
+        <div>
+          <h3>Como criar uma skill em cada ferramenta</h3>
+          <p>A maioria usa o mesmo formato, então vale aprender uma vez. É uma pasta com um <code class="code">SKILL.md</code>: um cabeçalho com <code class="code">name</code> e <code class="code">description</code>, e depois as instruções. A descrição é o que a IA lê pra decidir se usa a skill, então escreve curto e diz quando ela serve. O nome vai em minúsculas, com hífen.</p>
+        </div>
+      </div>
+      <p>Este é o exemplo mínimo. Ele vale pro Claude Code, Codex, Cursor e Antigravity:</p>
+      <div class="codebox">
+          <div class="codebox__bar"><span class="label">SKILL.md</span><button type="button" class="btn btn--ghost btn--sm copy" data-copy="code-skill-md">Copiar texto</button></div>
+          <pre class="codebox__pre" id="code-skill-md" tabindex="0"><code>---
+name: resumo-de-reuniao
+description: Resume a transcrição de uma reunião em decisões e próximos passos. Use quando eu colar notas ou a transcrição de uma reunião.
+---
+
+Leia o texto da reunião e responda assim:
+
+1. Decisões: uma linha por decisão.
+2. Próximos passos: quem faz o quê e até quando.
+3. Dúvidas em aberto: o que ficou sem resposta.
+
+Se faltar o responsável ou o prazo, escreva &quot;não informado&quot;. Não invente.</code></pre>
+        </div>
+
+      <div class="tool-tabs" data-tabs>
+        <div class="tablist" role="tablist" aria-label="Como criar uma skill em cada ferramenta">
+          <button type="button" class="tab" role="tab" id="tab-claude" aria-controls="panel-claude" aria-selected="true" tabindex="0"><img class="ai-logo" src="assets/logos/claude.svg" width="20" height="20" alt="" aria-hidden="true"> Claude</button>
+          <button type="button" class="tab" role="tab" id="tab-chatgpt" aria-controls="panel-chatgpt" aria-selected="false" tabindex="-1"><img class="ai-logo" src="assets/logos/chatgpt.svg" width="20" height="20" alt="" aria-hidden="true"> ChatGPT / Codex</button>
+          <button type="button" class="tab" role="tab" id="tab-cursor" aria-controls="panel-cursor" aria-selected="false" tabindex="-1"><span class="ai-dot" style="--brand:#7C5CFA" aria-hidden="true"></span> Cursor</button>
+          <button type="button" class="tab" role="tab" id="tab-gemini" aria-controls="panel-gemini" aria-selected="false" tabindex="-1"><img class="ai-logo" src="assets/logos/gemini.svg" width="20" height="20" alt="" aria-hidden="true"> Gemini / Antigravity</button>
+          <button type="button" class="tab" role="tab" id="tab-grok" aria-controls="panel-grok" aria-selected="false" tabindex="-1"><span class="ai-dot" style="--brand:#1F1B16" aria-hidden="true"></span> Grok Bot</button>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="panel-claude" aria-labelledby="tab-claude">
+          <div class="skill-tool">
+            <h4>Claude (Claude.ai)</h4>
+            <ol class="skill-steps">
+              <li>Em Settings, Capabilities, ligue “Code execution and file creation” (no layout novo, o nome é “Create and edit files”). As skills rodam dentro dele.</li>
+              <li>Crie a pasta com o <code class="code">SKILL.md</code> e compacte num ZIP. A pasta tem que ficar dentro do ZIP, não os arquivos soltos.</li>
+              <li>Em Customize, Skills, clique em “+”, depois “+ Create skill” e “Upload a skill”. Escolha o ZIP.</li>
+              <li>Ligue a skill na lista e teste com um pedido que combine com a descrição.</li>
+            </ol>
+            <p>Funciona do plano grátis ao Enterprise. A skill que você sobe é só sua, até você compartilhar.<sup class="fn"><a href="#fonte-86" aria-label="Fonte 86">86</a><a href="#fonte-87" aria-label="Fonte 87">87</a></sup></p>
+            <div class="codebox">
+          <div class="codebox__bar"><span class="label">SKILL.md</span><button type="button" class="btn btn--ghost btn--sm copy" data-copy="code-skill-claude">Copiar texto</button></div>
+          <pre class="codebox__pre" id="code-skill-claude" tabindex="0"><code>---
+name: resumo-de-reuniao
+description: Resume a transcrição de uma reunião em decisões e próximos passos. Use quando eu colar notas ou a transcrição de uma reunião.
+---
+
+Leia o texto da reunião e responda assim:
+
+1. Decisões: uma linha por decisão.
+2. Próximos passos: quem faz o quê e até quando.
+3. Dúvidas em aberto: o que ficou sem resposta.
+
+Se faltar o responsável ou o prazo, escreva &quot;não informado&quot;. Não invente.</code></pre>
+        </div>
+            <p class="skill-links"><a href="https://support.claude.com/en/articles/12512198-how-to-create-custom-skills" target="_blank" rel="noopener">Como criar skills personalizadas<span class="sr-only"> (abre em nova aba)</span></a> · <a href="https://support.claude.com/en/articles/12512180-use-skills-in-claude" target="_blank" rel="noopener">Como usar skills no Claude<span class="sr-only"> (abre em nova aba)</span></a></p>
+          </div>
+          <div class="skill-tool">
+            <h4>Claude (Claude Code)</h4>
+            <ol class="skill-steps">
+              <li>Crie a pasta da skill. Pra valer em todos os seus projetos: <code class="code">mkdir -p ~/.claude/skills/resumo-de-reuniao</code>. Pra valer só num projeto, use <code class="code">.claude/skills/</code> dentro dele (e commit pra equipe usar também).</li>
+              <li>Salve o <code class="code">SKILL.md</code> dentro da pasta.</li>
+              <li>Chame com <code class="code">/resumo-de-reuniao</code>, ou peça algo que combine com a descrição e o Claude carrega sozinho.</li>
+            </ol>
+            <p>Os arquivos antigos em <code class="code">.claude/commands/</code> continuam funcionando.<sup class="fn"><a href="#fonte-72" aria-label="Fonte 72">72</a></sup></p>
+            <div class="codebox">
+          <div class="codebox__bar"><span class="label">SKILL.md</span><button type="button" class="btn btn--ghost btn--sm copy" data-copy="code-skill-claude-code">Copiar texto</button></div>
+          <pre class="codebox__pre" id="code-skill-claude-code" tabindex="0"><code>---
+name: resumo-de-reuniao
+description: Resume a transcrição de uma reunião em decisões e próximos passos. Use quando eu colar notas ou a transcrição de uma reunião.
+---
+
+Leia o texto da reunião e responda assim:
+
+1. Decisões: uma linha por decisão.
+2. Próximos passos: quem faz o quê e até quando.
+3. Dúvidas em aberto: o que ficou sem resposta.
+
+Se faltar o responsável ou o prazo, escreva &quot;não informado&quot;. Não invente.</code></pre>
+        </div>
+            <p class="skill-links"><a href="https://code.claude.com/docs/en/skills" target="_blank" rel="noopener">Skills no Claude Code<span class="sr-only"> (abre em nova aba)</span></a></p>
+          </div>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="panel-chatgpt" aria-labelledby="tab-chatgpt" hidden>
+          <div class="skill-tool">
+            <h4>ChatGPT e Codex</h4>
+            <p>O Codex tem skills, no mesmo formato. No ChatGPT, as skills soltas estão no app de desktop. No ChatGPT web e no celular, só aparecem as skills que vêm dentro de plugins.<sup class="fn"><a href="#fonte-76" aria-label="Fonte 76">76</a></sup></p>
+            <ol class="skill-steps">
+              <li>Pelo caminho curto, no Codex digite <code class="code">$skill-creator</code> (no ChatGPT, <code class="code">@skill-creator</code>) e responda às perguntas: o que a skill faz e quando ela entra.</li>
+              <li>Pelo caminho manual, crie a pasta com <code class="code">SKILL.md</code> em <code class="code">.agents/skills/</code> no repositório, ou em <code class="code">~/.agents/skills/</code> pra valer em tudo.</li>
+              <li>O Codex percebe a mudança sozinho. Se a skill não aparecer, reinicie o Codex.</li>
+              <li>Pra usar, digite <code class="code">$</code> e o nome, ou rode <code class="code">/skills</code>. No ChatGPT, digite <code class="code">@</code>.</li>
+            </ol>
+            <div class="codebox">
+          <div class="codebox__bar"><span class="label">SKILL.md</span><button type="button" class="btn btn--ghost btn--sm copy" data-copy="code-skill-codex">Copiar texto</button></div>
+          <pre class="codebox__pre" id="code-skill-codex" tabindex="0"><code>---
+name: resumo-de-reuniao
+description: Resume a transcrição de uma reunião em decisões e próximos passos. Use quando eu colar notas ou a transcrição de uma reunião.
+---
+
+Leia o texto da reunião e responda assim:
+
+1. Decisões: uma linha por decisão.
+2. Próximos passos: quem faz o quê e até quando.
+3. Dúvidas em aberto: o que ficou sem resposta.
+
+Se faltar o responsável ou o prazo, escreva &quot;não informado&quot;. Não invente.</code></pre>
+        </div>
+            <p class="skill-links"><a href="https://developers.openai.com/codex/skills" target="_blank" rel="noopener">Build skills, na documentação da OpenAI<span class="sr-only"> (abre em nova aba)</span></a></p>
+          </div>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="panel-cursor" aria-labelledby="tab-cursor" hidden>
+          <div class="skill-tool">
+            <h4>Cursor</h4>
+            <ol class="skill-steps">
+              <li>No chat do Agent, digite <code class="code">/create-skill</code> e descreva o que você quer. O Cursor monta a estrutura e salva o arquivo.</li>
+              <li>Pra fazer na mão, crie <code class="code">.cursor/skills/resumo-de-reuniao/SKILL.md</code> no projeto, ou em <code class="code">~/.cursor/skills/</code> pra valer em tudo. O nome tem que ser igual ao da pasta.</li>
+              <li>Pra usar, digite <code class="code">/</code> no chat e procure o nome. O Agent também pode escolher a skill sozinho.</li>
+            </ol>
+            <p>Se você já tem regras ou comandos antigos, o <code class="code">/migrate-to-skills</code> converte os que servem. As regras de <code class="code">.cursor/rules</code> continuam existindo.<sup class="fn"><a href="#fonte-74" aria-label="Fonte 74">74</a><a href="#fonte-75" aria-label="Fonte 75">75</a></sup></p>
+            <div class="codebox">
+          <div class="codebox__bar"><span class="label">SKILL.md</span><button type="button" class="btn btn--ghost btn--sm copy" data-copy="code-skill-cursor">Copiar texto</button></div>
+          <pre class="codebox__pre" id="code-skill-cursor" tabindex="0"><code>---
+name: resumo-de-reuniao
+description: Resume a transcrição de uma reunião em decisões e próximos passos. Use quando eu colar notas ou a transcrição de uma reunião.
+---
+
+Leia o texto da reunião e responda assim:
+
+1. Decisões: uma linha por decisão.
+2. Próximos passos: quem faz o quê e até quando.
+3. Dúvidas em aberto: o que ficou sem resposta.
+
+Se faltar o responsável ou o prazo, escreva &quot;não informado&quot;. Não invente.</code></pre>
+        </div>
+            <p class="skill-links"><a href="https://cursor.com/docs/skills" target="_blank" rel="noopener">Skills no Cursor<span class="sr-only"> (abre em nova aba)</span></a></p>
+          </div>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="panel-gemini" aria-labelledby="tab-gemini" hidden>
+          <div class="skill-tool">
+            <h4>Gemini</h4>
+            <p>No app do Gemini, as skills substituíram os Gems. Você precisa ter 18 anos ou mais.<sup class="fn"><a href="#fonte-84" aria-label="Fonte 84">84</a><a href="#fonte-85" aria-label="Fonte 85">85</a></sup></p>
+            <ol class="skill-steps">
+              <li>Em gemini.google.com, abra Personalizar e depois Habilidades.</li>
+              <li>Clique em Criar. Dá pra criar com a ajuda do Gemini, a partir de um modelo, manualmente ou subindo um <code class="code">SKILL.md</code> (ou uma pasta, ou um ZIP).</li>
+              <li>No modo manual, preencha o nome (minúsculas com hífen), a descrição e as instruções, e clique em Criar.</li>
+              <li>Pra usar, digite <code class="code">/</code> e o nome em qualquer conversa. O Gemini também aplica a skill sozinho quando ela combina com o pedido.</li>
+            </ol>
+            <p>Dá pra criar direto no chat também: peça “Crie uma habilidade com base nestas instruções” e cole o texto.</p>
+            <p>Desde 17 de novembro de 2026, os Gems das contas pessoais (18 anos ou mais) só podem ser lidos, e eles saem do app em 17 de dezembro de 2026. O Google recria os Gems como skills sozinho.<sup class="fn"><a href="#fonte-85" aria-label="Fonte 85">85</a></sup></p>
+            <div class="codebox">
+          <div class="codebox__bar"><span class="label">SKILL.md</span><button type="button" class="btn btn--ghost btn--sm copy" data-copy="code-skill-gemini">Copiar texto</button></div>
+          <pre class="codebox__pre" id="code-skill-gemini" tabindex="0"><code>---
+name: resumo-de-reuniao
+description: Resume a transcrição de uma reunião em decisões e próximos passos. Use quando eu colar notas ou a transcrição de uma reunião.
+---
+
+Leia o texto da reunião e responda assim:
+
+1. Decisões: uma linha por decisão.
+2. Próximos passos: quem faz o quê e até quando.
+3. Dúvidas em aberto: o que ficou sem resposta.
+
+Se faltar o responsável ou o prazo, escreva &quot;não informado&quot;. Não invente.</code></pre>
+        </div>
+            <p class="skill-links"><a href="https://support.google.com/gemini/answer/17094296?hl=pt-BR&amp;co=GENIE.Platform%3DDesktop" target="_blank" rel="noopener">Criar e gerenciar habilidades<span class="sr-only"> (abre em nova aba)</span></a> · <a href="https://support.google.com/gemini/answer/18560919?hl=pt-BR" target="_blank" rel="noopener">A transição dos Gems<span class="sr-only"> (abre em nova aba)</span></a></p>
+          </div>
+          <div class="skill-tool">
+            <h4>Antigravity</h4>
+            <ol class="skill-steps">
+              <li>Crie a pasta <code class="code">.agents/skills/resumo-de-reuniao/</code> no projeto. Pra valer em todos os projetos, use <code class="code">~/.gemini/config/skills/</code>.</li>
+              <li>Salve o <code class="code">SKILL.md</code> dentro dela. Aqui só a <code class="code">description</code> é obrigatória. Sem <code class="code">name</code>, vale o nome da pasta.</li>
+              <li>No app, digite <code class="code">/</code> e o nome pra chamar a skill. No CLI, a skill vira um comando <code class="code">/nome</code> sozinha. Se criar uma skill com o CLI aberto, rode <code class="code">/skills reload</code>.</li>
+            </ol>
+            <p>Os workflows antigos estão obsoletos. No app, o <code class="code">/migrate-workflows</code> converte eles em skills.<sup class="fn"><a href="#fonte-82" aria-label="Fonte 82">82</a><a href="#fonte-83" aria-label="Fonte 83">83</a></sup></p>
+            <div class="codebox">
+          <div class="codebox__bar"><span class="label">SKILL.md</span><button type="button" class="btn btn--ghost btn--sm copy" data-copy="code-skill-antigravity">Copiar texto</button></div>
+          <pre class="codebox__pre" id="code-skill-antigravity" tabindex="0"><code>---
+name: resumo-de-reuniao
+description: Resume a transcrição de uma reunião em decisões e próximos passos. Use quando eu colar notas ou a transcrição de uma reunião.
+---
+
+Leia o texto da reunião e responda assim:
+
+1. Decisões: uma linha por decisão.
+2. Próximos passos: quem faz o quê e até quando.
+3. Dúvidas em aberto: o que ficou sem resposta.
+
+Se faltar o responsável ou o prazo, escreva &quot;não informado&quot;. Não invente.</code></pre>
+        </div>
+            <p class="skill-links"><a href="https://antigravity.google/docs/skills" target="_blank" rel="noopener">Skills no Antigravity<span class="sr-only"> (abre em nova aba)</span></a> · <a href="https://antigravity.google/docs/migration/workflows-to-skills" target="_blank" rel="noopener">Migração de workflows<span class="sr-only"> (abre em nova aba)</span></a></p>
+          </div>
+        </div>
+
+        <div class="tabpanel" role="tabpanel" id="panel-grok" aria-labelledby="tab-grok" hidden>
+          <div class="skill-tool">
+            <h4>Grok Bot</h4>
+            <p>No app, você não escreve um arquivo. Você faz a tarefa uma vez com o Bot, até ela sair certa, e pede pra ele guardar o método.<sup class="fn"><a href="#fonte-88" aria-label="Fonte 88">88</a></sup></p>
+            <ol class="skill-steps">
+              <li>Faça a tarefa com o Bot e ajuste até o resultado ficar bom.</li>
+              <li>Peça pra salvar. A documentação dá este modelo:
+                <div class="codebox">
+          <div class="codebox__bar"><span class="label">Pedido pra salvar a skill</span><button type="button" class="btn btn--ghost btn--sm copy" data-copy="code-grok-prompt">Copiar texto</button></div>
+          <pre class="codebox__pre" id="code-grok-prompt" tabindex="0"><code>Salve o processo que acabamos de usar como uma skill chamada &quot;Saúde semanal das contas&quot;.
+Inclua os sistemas de origem, as definições de risco, o formato de saída e a regra
+de que qualquer contato com cliente precisa da minha aprovação.</code></pre>
+        </div>
+              </li>
+              <li>Uma boa skill diz quando usar, quais acessos precisa, a sequência do trabalho, como conferir o resultado, o que devolver e o que exige aprovação.</li>
+              <li>Pra usar, peça a skill pelo nome. As skills privadas formam uma biblioteca só, compartilhada por todos os seus Bots. Se um Bot não achar a skill, abra “Connect apps” na barra lateral e ative ela em “Private skills” pra esse Bot.</li>
+            </ol>
+            <p>A documentação do app não cita o arquivo <code class="code">SKILL.md</code>. No Grok Build, o agente de terminal da xAI, a skill é uma pasta com <code class="code">SKILL.md</code> em <code class="code">.grok/skills/</code> ou <code class="code">~/.grok/skills/</code>.<sup class="fn"><a href="#fonte-88" aria-label="Fonte 88">88</a><a href="#fonte-89" aria-label="Fonte 89">89</a></sup></p>
+            <p class="skill-links"><a href="https://docs.x.ai/grok-bot/skills-routines-and-automations" target="_blank" rel="noopener">Skills e rotinas, no Grok Bot<span class="sr-only"> (abre em nova aba)</span></a> · <a href="https://docs.x.ai/build/features/skills-plugins-marketplaces" target="_blank" rel="noopener">Skills no Grok Build<span class="sr-only"> (abre em nova aba)</span></a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="section section--res" id="recursos" aria-labelledby="res-t">
   <div class="wrap">
     <header class="s-head">
@@ -590,7 +936,7 @@
     <div class="fontes" id="fontes">
       <h2 class="h3">Fontes</h2>
       <p class="muted">Os números pequenos ao longo da página levam pra cá.</p>
-      <div class="src-cols"><div class="src-group"><h3 class="mini-h">Preços e planos</h3><ol class="sources"><li id="fonte-1" value="1"><span>Claude, planos e preços:</span> <a href="https://claude.com/pricing" target="_blank" rel="noopener">claude.com/pricing</a></li><li id="fonte-2" value="2"><span>ChatGPT, planos e preços:</span> <a href="https://chatgpt.com/pt-BR/pricing/" target="_blank" rel="noopener">chatgpt.com/pt-BR/pricing/</a></li><li id="fonte-3" value="3"><span>ChatGPT, tabela de preços do Brasil usada pela página de assinatura (Plus R$ 99,90/mês; Pro a partir de R$ 525):</span> <a href="https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BR" target="_blank" rel="noopener">chatgpt.com/backend-anon/checkout_pricing_config/configs/BR</a></li><li id="fonte-4" value="4"><span>OpenAI, &quot;What is ChatGPT Plus?&quot;:</span> <a href="https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus" target="_blank" rel="noopener">help.openai.com/en/articles/6950777-what-is-chatgpt-plus</a></li><li id="fonte-5" value="5"><span>The X Subscription, preços (Premium; Grok Bot no Premium):</span> <a href="https://docs.x.ai/x-subscription/pricing" target="_blank" rel="noopener">docs.x.ai/x-subscription/pricing</a> e <a href="https://x.ai/pricing" target="_blank" rel="noopener">x.ai/pricing</a></li><li id="fonte-6" value="6"><span>Grok Bot no celular (app pra iPhone e Android):</span> <a href="https://docs.x.ai/grok-bot/mobile" target="_blank" rel="noopener">docs.x.ai/grok-bot/mobile</a></li><li id="fonte-7" value="7"><span>Gemini, assinaturas no Brasil (Google AI Pro R$ 96,99/mês, 5 TB no Google One, YouTube Premium Lite, Antigravity):</span> <a href="https://gemini.google/br/subscriptions/?hl=pt-BR" target="_blank" rel="noopener">gemini.google/br/subscriptions/?hl=pt-BR</a></li><li id="fonte-8" value="8"><span>Google Antigravity, preços (versão grátis, cota maior no AI Pro):</span> <a href="https://antigravity.google/pricing" target="_blank" rel="noopener">antigravity.google/pricing</a></li></ol></div><div class="src-group"><h3 class="mini-h">Nomes e recursos dos produtos</h3><ol class="sources"><li id="fonte-9" value="9"><span>Claude Duet (lista de espera, Brasil incluído):</span> <a href="https://claude.com/product/claude-duet" target="_blank" rel="noopener">claude.com/product/claude-duet</a></li><li id="fonte-10" value="10"><span>OpenAI, &quot;Introducing dots&quot;:</span> <a href="https://openai.com/index/introducing-dots/" target="_blank" rel="noopener">openai.com/index/introducing-dots/</a></li><li id="fonte-11" value="11"><span>Claude Motion (Team e Enterprise):</span> <a href="https://support.claude.com/en/articles/17454997-get-started-with-claude-motion" target="_blank" rel="noopener">support.claude.com/en/articles/17454997-get-started-with-cla…</a></li><li id="fonte-12" value="12"><span>Claude Cowork (planos pagos):</span> <a href="https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork" target="_blank" rel="noopener">support.claude.com/en/articles/13345190-get-started-with-cla…</a></li><li id="fonte-13" value="13"><span>Google Flow, como começar (50 créditos por dia sem assinatura):</span> <a href="https://support.google.com/flow/answer/16353333" target="_blank" rel="noopener">support.google.com/flow/answer/16353333</a></li><li id="fonte-14" value="14"><span>Grok Bot, visão geral:</span> <a href="https://docs.x.ai/grok-bot/overview" target="_blank" rel="noopener">docs.x.ai/grok-bot/overview</a></li></ol></div><div class="src-group"><h3 class="mini-h">Aprender</h3><ol class="sources"><li id="fonte-15" value="15"><span>Cursor Learn:</span> <a href="https://cursor.com/learn" target="_blank" rel="noopener">cursor.com/learn</a></li><li id="fonte-16" value="16"><span>Cursor, início rápido:</span> <a href="https://cursor.com/pt-BR/docs/get-started/quickstart" target="_blank" rel="noopener">cursor.com/pt-BR/docs/get-started/quickstart</a></li><li id="fonte-17" value="17"><span>Claude Academy:</span> <a href="https://academy.claude.com/" target="_blank" rel="noopener">academy.claude.com/</a></li><li id="fonte-18" value="18"><span>OpenAI Academy:</span> <a href="https://academy.openai.com/pages/courses" target="_blank" rel="noopener">academy.openai.com/pages/courses</a></li><li id="fonte-19" value="19"><span>OpenAI, primeiros passos com o ChatGPT:</span> <a href="https://openai.com/pt-BR/academy/getting-started/" target="_blank" rel="noopener">openai.com/pt-BR/academy/getting-started/</a></li><li id="fonte-20" value="20"><span>Google AI Essentials:</span> <a href="https://grow.google/ai-essentials/" target="_blank" rel="noopener">grow.google/ai-essentials/</a></li><li id="fonte-21" value="21"><span>Stitch:</span> <a href="https://stitch.google.com/" target="_blank" rel="noopener">stitch.google.com/</a></li><li id="fonte-22" value="22"><span>Google AI Studio:</span> <a href="https://aistudio.google.com/" target="_blank" rel="noopener">aistudio.google.com/</a></li><li id="fonte-23" value="23"><span>Antigravity, primeiros passos:</span> <a href="https://antigravity.google/docs/getting-started" target="_blank" rel="noopener">antigravity.google/docs/getting-started</a></li></ol></div><div class="src-group"><h3 class="mini-h">Motion e design</h3><ol class="sources"><li id="fonte-24" value="24"><span>Google Flow, créditos (1.000 créditos mensais a mais no Google AI Pro):</span> <a href="https://support.google.com/flow/answer/16526234?hl=pt-BR" target="_blank" rel="noopener">support.google.com/flow/answer/16526234?hl=pt-BR</a></li><li id="fonte-25" value="25"><span>Google Flow, países com acesso (Brasil na lista):</span> <a href="https://support.google.com/flow/answer/16353544?hl=en" target="_blank" rel="noopener">support.google.com/flow/answer/16353544?hl=en</a></li><li id="fonte-26" value="26"><span>Google Flow, o produto:</span> <a href="https://flow.google.com/" target="_blank" rel="noopener">flow.google.com/</a></li><li id="fonte-27" value="27"><span>Claude Artifacts (Design, Slides e Docs em todos os planos, inclusive o grátis):</span> <a href="https://claude.com/features/artifacts" target="_blank" rel="noopener">claude.com/features/artifacts</a></li><li id="fonte-28" value="28"><span>Smart Animate no Figma (todos os planos, no protótipo):</span> <a href="https://help.figma.com/hc/en-us/articles/360039818874-Smart-animate-layers-between-frames" target="_blank" rel="noopener">help.figma.com/hc/en-us/articles/360039818874-Smart-animate-…</a></li><li id="fonte-29" value="29"><span>Figma Motion (beta; linha do tempo no arquivo):</span> <a href="https://help.figma.com/hc/en-us/articles/41274629073303-Explore-Figma-Motion" target="_blank" rel="noopener">help.figma.com/hc/en-us/articles/41274629073303-Explore-Figm…</a></li><li id="fonte-30" value="30"><span>O que está em beta no Figma (Motion: alguns recursos pedem assento Full num plano pago):</span> <a href="https://help.figma.com/hc/en-us/articles/4406787442711-What-Figma-features-are-in-beta" target="_blank" rel="noopener">help.figma.com/hc/en-us/articles/4406787442711-What-Figma-fe…</a></li><li id="fonte-31" value="31"><span>Animações CSS, MDN:</span> <a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS/Guides/Animations/Using" target="_blank" rel="noopener">developer.mozilla.org/pt-BR/docs/Web/CSS/Guides/Animations/U…</a></li><li id="fonte-32" value="32"><span>Lottie (formato JSON de animação):</span> <a href="https://lottie.airbnb.tech/" target="_blank" rel="noopener">lottie.airbnb.tech/</a></li><li id="fonte-33" value="33"><span>Começar com a IA do Figma (agente, Make, ferramentas pontuais):</span> <a href="https://help.figma.com/hc/en-us/articles/23870272542231-Get-started-with-Figma-AI" target="_blank" rel="noopener">help.figma.com/hc/en-us/articles/23870272542231-Get-started-…</a></li><li id="fonte-34" value="34"><span>MCP do Figma:</span> <a href="https://help.figma.com/hc/en-us/articles/39216419318551-Get-started-with-the-Figma-MCP-server" target="_blank" rel="noopener">help.figma.com/hc/en-us/articles/39216419318551-Get-started-…</a></li></ol></div><div class="src-group"><h3 class="mini-h">Vídeos oficiais (títulos e canais do player do YouTube)</h3><ol class="sources"><li id="fonte-35" value="35"><span>Introducing Claude Code (Anthropic, canal oficial):</span> <a href="https://www.youtube.com/watch?v=AJpK3YTTKZ4" target="_blank" rel="noopener">www.youtube.com/watch?v=AJpK3YTTKZ4</a></li><li id="fonte-36" value="36"><span>A first look at the Codex app (OpenAI, canal oficial):</span> <a href="https://www.youtube.com/watch?v=0e-Brv-gS9Q" target="_blank" rel="noopener">www.youtube.com/watch?v=0e-Brv-gS9Q</a></li><li id="fonte-37" value="37"><span>Introducing Grok Bot (Grok, canal oficial):</span> <a href="https://www.youtube.com/watch?v=F1_0Lkp16Rc" target="_blank" rel="noopener">www.youtube.com/watch?v=F1_0Lkp16Rc</a></li><li id="fonte-38" value="38"><span>A new era of intelligence with Gemini 3 (Google DeepMind, canal oficial):</span> <a href="https://www.youtube.com/watch?v=98DcoXwGX6I" target="_blank" rel="noopener">www.youtube.com/watch?v=98DcoXwGX6I</a></li><li id="fonte-39" value="39"><span>Introducing Claude Duet (Claude, canal oficial):</span> <a href="https://www.youtube.com/watch?v=Fb-68zqcSVs" target="_blank" rel="noopener">www.youtube.com/watch?v=Fb-68zqcSVs</a></li><li id="fonte-40" value="40"><span>The dots demo, take two | OpenAI DevDay 2026 (OpenAI, canal oficial):</span> <a href="https://www.youtube.com/watch?v=fHEIw5CcN5U" target="_blank" rel="noopener">www.youtube.com/watch?v=fHEIw5CcN5U</a></li><li id="fonte-41" value="41"><span>Grok Bot 101 (Grok, canal oficial):</span> <a href="https://www.youtube.com/watch?v=CODaDnHwe2M" target="_blank" rel="noopener">www.youtube.com/watch?v=CODaDnHwe2M</a></li><li id="fonte-42" value="42"><span>Welcome to Google Antigravity 🚀 (Google Antigravity, canal oficial):</span> <a href="https://www.youtube.com/watch?v=SVCBA-pBgt0" target="_blank" rel="noopener">www.youtube.com/watch?v=SVCBA-pBgt0</a></li><li id="fonte-43" value="43"><span>Create with Flow | How to use Google’s AI Creative Studio (Google, canal oficial):</span> <a href="https://www.youtube.com/watch?v=oKjDeMtBZ4g" target="_blank" rel="noopener">www.youtube.com/watch?v=oKjDeMtBZ4g</a></li><li id="fonte-44" value="44"><span>Introducing Claude Dashboards and Claude Motion (Claude, canal oficial):</span> <a href="https://www.youtube.com/watch?v=_Ui4ZkYm4ho" target="_blank" rel="noopener">www.youtube.com/watch?v=_Ui4ZkYm4ho</a></li><li id="fonte-45" value="45"><span>Make a 3D transform card flip animation in Figma Motion (Figma, canal oficial):</span> <a href="https://www.youtube.com/watch?v=H_-Yz8K71DQ" target="_blank" rel="noopener">www.youtube.com/watch?v=H_-Yz8K71DQ</a></li><li id="fonte-46" value="46"><span>Build more personal sites with Codex (OpenAI, canal oficial):</span> <a href="https://www.youtube.com/watch?v=KJ_7KPKlO_Q" target="_blank" rel="noopener">www.youtube.com/watch?v=KJ_7KPKlO_Q</a></li><li id="fonte-47" value="47"><span>Cursor Agent: 10 Pro Tips! (Cursor, canal oficial):</span> <a href="https://www.youtube.com/watch?v=WVeYLlKOWc0" target="_blank" rel="noopener">www.youtube.com/watch?v=WVeYLlKOWc0</a></li><li id="fonte-48" value="48"><span>How to build apps and automate tasks with Google Antigravity 2.0 (Google, canal oficial):</span> <a href="https://www.youtube.com/watch?v=bSp-foRDH5M" target="_blank" rel="noopener">www.youtube.com/watch?v=bSp-foRDH5M</a></li><li id="fonte-49" value="49"><span>Get started with the Figma agent (Figma, canal oficial):</span> <a href="https://www.youtube.com/watch?v=-lmPThONhhA" target="_blank" rel="noopener">www.youtube.com/watch?v=-lmPThONhhA</a></li><li id="fonte-50" value="50"><span>Figma tutorial: Code to canvas with your design system (Figma, canal oficial):</span> <a href="https://www.youtube.com/watch?v=dKB2VIG3wAA" target="_blank" rel="noopener">www.youtube.com/watch?v=dKB2VIG3wAA</a></li><li id="fonte-51" value="51"><span>How Anthropic uses Claude in Product Management (Claude, canal oficial):</span> <a href="https://www.youtube.com/watch?v=91AJ0cpgLlQ" target="_blank" rel="noopener">www.youtube.com/watch?v=91AJ0cpgLlQ</a></li><li id="fonte-52" value="52"><span>Use ChatGPT Work to turn product insights into a team action plan (OpenAI, canal oficial):</span> <a href="https://www.youtube.com/watch?v=wK0zWeVyLM4" target="_blank" rel="noopener">www.youtube.com/watch?v=wK0zWeVyLM4</a></li><li id="fonte-53" value="53"><span>Organize your desktop files with Cowork (Anthropic, canal oficial):</span> <a href="https://www.youtube.com/watch?v=WBNZpAWhw5E" target="_blank" rel="noopener">www.youtube.com/watch?v=WBNZpAWhw5E</a></li><li id="fonte-54" value="54"><span>Introducing Cowork: Claude Code for the rest of your work (Anthropic, canal oficial):</span> <a href="https://www.youtube.com/watch?v=UAmKyyZ-b9E" target="_blank" rel="noopener">www.youtube.com/watch?v=UAmKyyZ-b9E</a></li><li id="fonte-55" value="55"><span>Cursor 101 (Cursor, canal oficial):</span> <a href="https://www.youtube.com/watch?v=4IskO3BKwNY" target="_blank" rel="noopener">www.youtube.com/watch?v=4IskO3BKwNY</a></li></ol></div><div class="src-group"><h3 class="mini-h">Vibecoding e ferramentas</h3><ol class="sources"><li id="fonte-56" value="56"><span>Claude Code (o que é e onde roda):</span> <a href="https://claude.com/product/claude-code" target="_blank" rel="noopener">claude.com/product/claude-code</a></li><li id="fonte-57" value="57"><span>OpenAI Codex:</span> <a href="https://openai.com/codex/" target="_blank" rel="noopener">openai.com/codex/</a></li><li id="fonte-58" value="58"><span>Preços do Codex (incluso nos planos do ChatGPT; uso ampliado no Plus; Cloud não entra no Free nem no Go):</span> <a href="https://chatgpt.com/codex/pricing/" target="_blank" rel="noopener">chatgpt.com/codex/pricing/</a> e <a href="https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan" target="_blank" rel="noopener">help.openai.com/en/articles/11369540-using-codex-with-your-c…</a></li><li id="fonte-59" value="59"><span>Cursor, preços (Grátis, Plus US$ 8/mês, Premium US$ 30/mês):</span> <a href="https://cursor.com/pricing" target="_blank" rel="noopener">cursor.com/pricing</a></li><li id="fonte-60" value="60"><span>Claude Code 101:</span> <a href="https://academy.claude.com/courses/claude-code-101" target="_blank" rel="noopener">academy.claude.com/courses/claude-code-101</a></li><li id="fonte-61" value="61"><span>Claude Academy, Create a custom webpage:</span> <a href="https://academy.claude.com/use-cases/create-a-custom-webpage" target="_blank" rel="noopener">academy.claude.com/use-cases/create-a-custom-webpage</a></li></ol></div><div class="src-group"><h3 class="mini-h">Termos de IA</h3><ol class="sources"><li id="fonte-62" value="62"><span>O que é o Model Context Protocol:</span> <a href="https://modelcontextprotocol.io/docs/getting-started/intro" target="_blank" rel="noopener">modelcontextprotocol.io/docs/getting-started/intro</a></li><li id="fonte-63" value="63"><span>Thinking (raciocínio), Anthropic:</span> <a href="https://platform.claude.com/docs/en/build-with-claude/thinking" target="_blank" rel="noopener">platform.claude.com/docs/en/build-with-claude/thinking</a></li><li id="fonte-64" value="64"><span>Reasoning models, OpenAI:</span> <a href="https://developers.openai.com/api/docs/guides/reasoning" target="_blank" rel="noopener">developers.openai.com/api/docs/guides/reasoning</a></li><li id="fonte-65" value="65"><span>Artificial Analysis (índices de qualidade, tempo e custo):</span> <a href="https://artificialanalysis.ai" target="_blank" rel="noopener">artificialanalysis.ai</a></li><li id="fonte-66" value="66"><span>Cursor Learn, alucinação e limitações:</span> <a href="https://cursor.com/learn/hallucination-limitations" target="_blank" rel="noopener">cursor.com/learn/hallucination-limitations</a></li><li id="fonte-67" value="67"><span>Janela de contexto, Anthropic:</span> <a href="https://platform.claude.com/docs/en/build-with-claude/context-windows" target="_blank" rel="noopener">platform.claude.com/docs/en/build-with-claude/context-window…</a></li><li id="fonte-68" value="68"><span>Tokens, ajuda da OpenAI:</span> <a href="https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens" target="_blank" rel="noopener">help.openai.com/en/articles/4936856-understanding-and-counti…</a></li></ol></div>
+      <div class="src-cols"><div class="src-group"><h3 class="mini-h">Preços e planos</h3><ol class="sources"><li id="fonte-1" value="1"><span>Claude, planos e preços:</span> <a href="https://claude.com/pricing" target="_blank" rel="noopener">claude.com/pricing</a></li><li id="fonte-2" value="2"><span>ChatGPT, planos e preços:</span> <a href="https://chatgpt.com/pt-BR/pricing/" target="_blank" rel="noopener">chatgpt.com/pt-BR/pricing/</a></li><li id="fonte-3" value="3"><span>ChatGPT, tabela de preços do Brasil usada pela página de assinatura (Plus R$ 99,90/mês; Pro a partir de R$ 525):</span> <a href="https://chatgpt.com/backend-anon/checkout_pricing_config/configs/BR" target="_blank" rel="noopener">chatgpt.com/backend-anon/checkout_pricing_config/configs/BR</a></li><li id="fonte-4" value="4"><span>OpenAI, &quot;What is ChatGPT Plus?&quot;:</span> <a href="https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus" target="_blank" rel="noopener">help.openai.com/en/articles/6950777-what-is-chatgpt-plus</a></li><li id="fonte-5" value="5"><span>The X Subscription, preços (Premium; Grok Bot no Premium):</span> <a href="https://docs.x.ai/x-subscription/pricing" target="_blank" rel="noopener">docs.x.ai/x-subscription/pricing</a> e <a href="https://x.ai/pricing" target="_blank" rel="noopener">x.ai/pricing</a></li><li id="fonte-6" value="6"><span>Grok Bot no celular (app pra iPhone e Android):</span> <a href="https://docs.x.ai/grok-bot/mobile" target="_blank" rel="noopener">docs.x.ai/grok-bot/mobile</a></li><li id="fonte-7" value="7"><span>Gemini, assinaturas no Brasil (Google AI Pro R$ 96,99/mês, 5 TB no Google One, YouTube Premium Lite, Antigravity):</span> <a href="https://gemini.google/br/subscriptions/?hl=pt-BR" target="_blank" rel="noopener">gemini.google/br/subscriptions/?hl=pt-BR</a></li><li id="fonte-8" value="8"><span>Google Antigravity, preços (versão grátis, cota maior no AI Pro):</span> <a href="https://antigravity.google/pricing" target="_blank" rel="noopener">antigravity.google/pricing</a></li></ol></div><div class="src-group"><h3 class="mini-h">Nomes e recursos dos produtos</h3><ol class="sources"><li id="fonte-9" value="9"><span>Claude Duet (lista de espera, Brasil incluído):</span> <a href="https://claude.com/product/claude-duet" target="_blank" rel="noopener">claude.com/product/claude-duet</a></li><li id="fonte-10" value="10"><span>OpenAI, &quot;Introducing dots&quot;:</span> <a href="https://openai.com/index/introducing-dots/" target="_blank" rel="noopener">openai.com/index/introducing-dots/</a></li><li id="fonte-11" value="11"><span>Claude Motion (Team e Enterprise):</span> <a href="https://support.claude.com/en/articles/17454997-get-started-with-claude-motion" target="_blank" rel="noopener">support.claude.com/en/articles/17454997-get-started-with-cla…</a></li><li id="fonte-12" value="12"><span>Claude Cowork (planos pagos):</span> <a href="https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork" target="_blank" rel="noopener">support.claude.com/en/articles/13345190-get-started-with-cla…</a></li><li id="fonte-13" value="13"><span>Google Flow, como começar (50 créditos por dia sem assinatura):</span> <a href="https://support.google.com/flow/answer/16353333" target="_blank" rel="noopener">support.google.com/flow/answer/16353333</a></li><li id="fonte-14" value="14"><span>Grok Bot, visão geral:</span> <a href="https://docs.x.ai/grok-bot/overview" target="_blank" rel="noopener">docs.x.ai/grok-bot/overview</a></li></ol></div><div class="src-group"><h3 class="mini-h">Aprender</h3><ol class="sources"><li id="fonte-15" value="15"><span>Cursor Learn:</span> <a href="https://cursor.com/learn" target="_blank" rel="noopener">cursor.com/learn</a></li><li id="fonte-16" value="16"><span>Cursor, início rápido:</span> <a href="https://cursor.com/pt-BR/docs/get-started/quickstart" target="_blank" rel="noopener">cursor.com/pt-BR/docs/get-started/quickstart</a></li><li id="fonte-17" value="17"><span>Claude Academy:</span> <a href="https://academy.claude.com/" target="_blank" rel="noopener">academy.claude.com/</a></li><li id="fonte-18" value="18"><span>OpenAI Academy:</span> <a href="https://academy.openai.com/pages/courses" target="_blank" rel="noopener">academy.openai.com/pages/courses</a></li><li id="fonte-19" value="19"><span>OpenAI, primeiros passos com o ChatGPT:</span> <a href="https://openai.com/pt-BR/academy/getting-started/" target="_blank" rel="noopener">openai.com/pt-BR/academy/getting-started/</a></li><li id="fonte-20" value="20"><span>Google AI Essentials:</span> <a href="https://grow.google/ai-essentials/" target="_blank" rel="noopener">grow.google/ai-essentials/</a></li><li id="fonte-21" value="21"><span>Stitch:</span> <a href="https://stitch.google.com/" target="_blank" rel="noopener">stitch.google.com/</a></li><li id="fonte-22" value="22"><span>Google AI Studio:</span> <a href="https://aistudio.google.com/" target="_blank" rel="noopener">aistudio.google.com/</a></li><li id="fonte-23" value="23"><span>Antigravity, primeiros passos:</span> <a href="https://antigravity.google/docs/getting-started" target="_blank" rel="noopener">antigravity.google/docs/getting-started</a></li></ol></div><div class="src-group"><h3 class="mini-h">Motion e design</h3><ol class="sources"><li id="fonte-24" value="24"><span>Google Flow, créditos (1.000 créditos mensais a mais no Google AI Pro):</span> <a href="https://support.google.com/flow/answer/16526234?hl=pt-BR" target="_blank" rel="noopener">support.google.com/flow/answer/16526234?hl=pt-BR</a></li><li id="fonte-25" value="25"><span>Google Flow, países com acesso (Brasil na lista):</span> <a href="https://support.google.com/flow/answer/16353544?hl=en" target="_blank" rel="noopener">support.google.com/flow/answer/16353544?hl=en</a></li><li id="fonte-26" value="26"><span>Google Flow, o produto:</span> <a href="https://flow.google.com/" target="_blank" rel="noopener">flow.google.com/</a></li><li id="fonte-27" value="27"><span>Claude Artifacts (Design, Slides e Docs em todos os planos, inclusive o grátis):</span> <a href="https://claude.com/features/artifacts" target="_blank" rel="noopener">claude.com/features/artifacts</a></li><li id="fonte-28" value="28"><span>Smart Animate no Figma (todos os planos, no protótipo):</span> <a href="https://help.figma.com/hc/en-us/articles/360039818874-Smart-animate-layers-between-frames" target="_blank" rel="noopener">help.figma.com/hc/en-us/articles/360039818874-Smart-animate-…</a></li><li id="fonte-29" value="29"><span>Figma Motion (beta; linha do tempo no arquivo):</span> <a href="https://help.figma.com/hc/en-us/articles/41274629073303-Explore-Figma-Motion" target="_blank" rel="noopener">help.figma.com/hc/en-us/articles/41274629073303-Explore-Figm…</a></li><li id="fonte-30" value="30"><span>O que está em beta no Figma (Motion: alguns recursos pedem assento Full num plano pago):</span> <a href="https://help.figma.com/hc/en-us/articles/4406787442711-What-Figma-features-are-in-beta" target="_blank" rel="noopener">help.figma.com/hc/en-us/articles/4406787442711-What-Figma-fe…</a></li><li id="fonte-31" value="31"><span>Animações CSS, MDN:</span> <a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS/Guides/Animations/Using" target="_blank" rel="noopener">developer.mozilla.org/pt-BR/docs/Web/CSS/Guides/Animations/U…</a></li><li id="fonte-32" value="32"><span>Lottie (formato JSON de animação):</span> <a href="https://lottie.airbnb.tech/" target="_blank" rel="noopener">lottie.airbnb.tech/</a></li><li id="fonte-33" value="33"><span>Começar com a IA do Figma (agente, Make, ferramentas pontuais):</span> <a href="https://help.figma.com/hc/en-us/articles/23870272542231-Get-started-with-Figma-AI" target="_blank" rel="noopener">help.figma.com/hc/en-us/articles/23870272542231-Get-started-…</a></li><li id="fonte-34" value="34"><span>MCP do Figma:</span> <a href="https://help.figma.com/hc/en-us/articles/39216419318551-Get-started-with-the-Figma-MCP-server" target="_blank" rel="noopener">help.figma.com/hc/en-us/articles/39216419318551-Get-started-…</a></li></ol></div><div class="src-group"><h3 class="mini-h">Vídeos oficiais (títulos e canais do player do YouTube)</h3><ol class="sources"><li id="fonte-35" value="35"><span>Introducing Claude Code (Anthropic, canal oficial):</span> <a href="https://www.youtube.com/watch?v=AJpK3YTTKZ4" target="_blank" rel="noopener">www.youtube.com/watch?v=AJpK3YTTKZ4</a></li><li id="fonte-36" value="36"><span>A first look at the Codex app (OpenAI, canal oficial):</span> <a href="https://www.youtube.com/watch?v=0e-Brv-gS9Q" target="_blank" rel="noopener">www.youtube.com/watch?v=0e-Brv-gS9Q</a></li><li id="fonte-37" value="37"><span>Introducing Grok Bot (Grok, canal oficial):</span> <a href="https://www.youtube.com/watch?v=F1_0Lkp16Rc" target="_blank" rel="noopener">www.youtube.com/watch?v=F1_0Lkp16Rc</a></li><li id="fonte-38" value="38"><span>A new era of intelligence with Gemini 3 (Google DeepMind, canal oficial):</span> <a href="https://www.youtube.com/watch?v=98DcoXwGX6I" target="_blank" rel="noopener">www.youtube.com/watch?v=98DcoXwGX6I</a></li><li id="fonte-39" value="39"><span>Introducing Claude Duet (Claude, canal oficial):</span> <a href="https://www.youtube.com/watch?v=Fb-68zqcSVs" target="_blank" rel="noopener">www.youtube.com/watch?v=Fb-68zqcSVs</a></li><li id="fonte-40" value="40"><span>The dots demo, take two | OpenAI DevDay 2026 (OpenAI, canal oficial):</span> <a href="https://www.youtube.com/watch?v=fHEIw5CcN5U" target="_blank" rel="noopener">www.youtube.com/watch?v=fHEIw5CcN5U</a></li><li id="fonte-41" value="41"><span>Grok Bot 101 (Grok, canal oficial):</span> <a href="https://www.youtube.com/watch?v=CODaDnHwe2M" target="_blank" rel="noopener">www.youtube.com/watch?v=CODaDnHwe2M</a></li><li id="fonte-42" value="42"><span>Welcome to Google Antigravity 🚀 (Google Antigravity, canal oficial):</span> <a href="https://www.youtube.com/watch?v=SVCBA-pBgt0" target="_blank" rel="noopener">www.youtube.com/watch?v=SVCBA-pBgt0</a></li><li id="fonte-43" value="43"><span>Create with Flow | How to use Google’s AI Creative Studio (Google, canal oficial):</span> <a href="https://www.youtube.com/watch?v=oKjDeMtBZ4g" target="_blank" rel="noopener">www.youtube.com/watch?v=oKjDeMtBZ4g</a></li><li id="fonte-44" value="44"><span>Introducing Claude Dashboards and Claude Motion (Claude, canal oficial):</span> <a href="https://www.youtube.com/watch?v=_Ui4ZkYm4ho" target="_blank" rel="noopener">www.youtube.com/watch?v=_Ui4ZkYm4ho</a></li><li id="fonte-45" value="45"><span>Make a 3D transform card flip animation in Figma Motion (Figma, canal oficial):</span> <a href="https://www.youtube.com/watch?v=H_-Yz8K71DQ" target="_blank" rel="noopener">www.youtube.com/watch?v=H_-Yz8K71DQ</a></li><li id="fonte-46" value="46"><span>Build more personal sites with Codex (OpenAI, canal oficial):</span> <a href="https://www.youtube.com/watch?v=KJ_7KPKlO_Q" target="_blank" rel="noopener">www.youtube.com/watch?v=KJ_7KPKlO_Q</a></li><li id="fonte-47" value="47"><span>Cursor Agent: 10 Pro Tips! (Cursor, canal oficial):</span> <a href="https://www.youtube.com/watch?v=WVeYLlKOWc0" target="_blank" rel="noopener">www.youtube.com/watch?v=WVeYLlKOWc0</a></li><li id="fonte-48" value="48"><span>How to build apps and automate tasks with Google Antigravity 2.0 (Google, canal oficial):</span> <a href="https://www.youtube.com/watch?v=bSp-foRDH5M" target="_blank" rel="noopener">www.youtube.com/watch?v=bSp-foRDH5M</a></li><li id="fonte-49" value="49"><span>Get started with the Figma agent (Figma, canal oficial):</span> <a href="https://www.youtube.com/watch?v=-lmPThONhhA" target="_blank" rel="noopener">www.youtube.com/watch?v=-lmPThONhhA</a></li><li id="fonte-50" value="50"><span>Figma tutorial: Code to canvas with your design system (Figma, canal oficial):</span> <a href="https://www.youtube.com/watch?v=dKB2VIG3wAA" target="_blank" rel="noopener">www.youtube.com/watch?v=dKB2VIG3wAA</a></li><li id="fonte-51" value="51"><span>How Anthropic uses Claude in Product Management (Claude, canal oficial):</span> <a href="https://www.youtube.com/watch?v=91AJ0cpgLlQ" target="_blank" rel="noopener">www.youtube.com/watch?v=91AJ0cpgLlQ</a></li><li id="fonte-52" value="52"><span>Use ChatGPT Work to turn product insights into a team action plan (OpenAI, canal oficial):</span> <a href="https://www.youtube.com/watch?v=wK0zWeVyLM4" target="_blank" rel="noopener">www.youtube.com/watch?v=wK0zWeVyLM4</a></li><li id="fonte-53" value="53"><span>Organize your desktop files with Cowork (Anthropic, canal oficial):</span> <a href="https://www.youtube.com/watch?v=WBNZpAWhw5E" target="_blank" rel="noopener">www.youtube.com/watch?v=WBNZpAWhw5E</a></li><li id="fonte-54" value="54"><span>Introducing Cowork: Claude Code for the rest of your work (Anthropic, canal oficial):</span> <a href="https://www.youtube.com/watch?v=UAmKyyZ-b9E" target="_blank" rel="noopener">www.youtube.com/watch?v=UAmKyyZ-b9E</a></li><li id="fonte-55" value="55"><span>Cursor 101 (Cursor, canal oficial):</span> <a href="https://www.youtube.com/watch?v=4IskO3BKwNY" target="_blank" rel="noopener">www.youtube.com/watch?v=4IskO3BKwNY</a></li></ol></div><div class="src-group"><h3 class="mini-h">Vibecoding e ferramentas</h3><ol class="sources"><li id="fonte-56" value="56"><span>Claude Code (o que é e onde roda):</span> <a href="https://claude.com/product/claude-code" target="_blank" rel="noopener">claude.com/product/claude-code</a></li><li id="fonte-57" value="57"><span>OpenAI Codex:</span> <a href="https://openai.com/codex/" target="_blank" rel="noopener">openai.com/codex/</a></li><li id="fonte-58" value="58"><span>Preços do Codex (incluso nos planos do ChatGPT; uso ampliado no Plus; Cloud não entra no Free nem no Go):</span> <a href="https://chatgpt.com/codex/pricing/" target="_blank" rel="noopener">chatgpt.com/codex/pricing/</a> e <a href="https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan" target="_blank" rel="noopener">help.openai.com/en/articles/11369540-using-codex-with-your-c…</a></li><li id="fonte-59" value="59"><span>Cursor, preços (Grátis, Plus US$ 8/mês, Premium US$ 30/mês):</span> <a href="https://cursor.com/pricing" target="_blank" rel="noopener">cursor.com/pricing</a></li><li id="fonte-60" value="60"><span>Claude Code 101:</span> <a href="https://academy.claude.com/courses/claude-code-101" target="_blank" rel="noopener">academy.claude.com/courses/claude-code-101</a></li><li id="fonte-61" value="61"><span>Claude Academy, Create a custom webpage:</span> <a href="https://academy.claude.com/use-cases/create-a-custom-webpage" target="_blank" rel="noopener">academy.claude.com/use-cases/create-a-custom-webpage</a></li></ol></div><div class="src-group"><h3 class="mini-h">Termos de IA</h3><ol class="sources"><li id="fonte-62" value="62"><span>O que é o Model Context Protocol:</span> <a href="https://modelcontextprotocol.io/docs/getting-started/intro" target="_blank" rel="noopener">modelcontextprotocol.io/docs/getting-started/intro</a></li><li id="fonte-63" value="63"><span>Thinking (raciocínio), Anthropic:</span> <a href="https://platform.claude.com/docs/en/build-with-claude/thinking" target="_blank" rel="noopener">platform.claude.com/docs/en/build-with-claude/thinking</a></li><li id="fonte-64" value="64"><span>Reasoning models, OpenAI:</span> <a href="https://developers.openai.com/api/docs/guides/reasoning" target="_blank" rel="noopener">developers.openai.com/api/docs/guides/reasoning</a></li><li id="fonte-65" value="65"><span>Artificial Analysis (índices de qualidade, tempo e custo):</span> <a href="https://artificialanalysis.ai" target="_blank" rel="noopener">artificialanalysis.ai</a></li><li id="fonte-66" value="66"><span>Cursor Learn, alucinação e limitações:</span> <a href="https://cursor.com/learn/hallucination-limitations" target="_blank" rel="noopener">cursor.com/learn/hallucination-limitations</a></li><li id="fonte-67" value="67"><span>Janela de contexto, Anthropic:</span> <a href="https://platform.claude.com/docs/en/build-with-claude/context-windows" target="_blank" rel="noopener">platform.claude.com/docs/en/build-with-claude/context-window…</a></li><li id="fonte-68" value="68"><span>Tokens, ajuda da OpenAI:</span> <a href="https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens" target="_blank" rel="noopener">help.openai.com/en/articles/4936856-understanding-and-counti…</a></li></ol></div><div class="src-group"><h3 class="mini-h">Skills, comandos e regras</h3><ol class="sources"><li id="fonte-69" value="69"><span>Cursor, regras (regras carregadas no começo do contexto; AGENTS.md na raiz e subpastas; <code class="code">.cursor/rules</code>):</span> <a href="https://cursor.com/docs/rules" target="_blank" rel="noopener">cursor.com/docs/rules</a></li><li id="fonte-70" value="70"><span>Agent Skills, o padrão aberto:</span> <a href="https://agentskills.io" target="_blank" rel="noopener">agentskills.io</a></li><li id="fonte-71" value="71"><span>Claude Code, comandos (comandos prontos e skills incluídas):</span> <a href="https://code.claude.com/docs/en/commands" target="_blank" rel="noopener">code.claude.com/docs/en/commands</a></li><li id="fonte-72" value="72"><span>Claude Code, skills (comandos unidos às skills; onde salvar; <code class="code">/nome</code>):</span> <a href="https://code.claude.com/docs/en/skills" target="_blank" rel="noopener">code.claude.com/docs/en/skills</a></li><li id="fonte-73" value="73"><span>Claude Code, memória e AGENTS.md (leitura direta, versão 2.1.277, import com <code class="code">@AGENTS.md</code>):</span> <a href="https://code.claude.com/docs/en/memory" target="_blank" rel="noopener">code.claude.com/docs/en/memory</a></li><li id="fonte-74" value="74"><span>Cursor, skills (<code class="code">/create-skill</code>, <code class="code">.cursor/skills/</code>, campos obrigatórios):</span> <a href="https://cursor.com/docs/skills" target="_blank" rel="noopener">cursor.com/docs/skills</a></li><li id="fonte-75" value="75"><span>Cursor, ajuda sobre skills (<code class="code">/migrate-to-skills</code>):</span> <a href="https://cursor.com/help/customization/skills" target="_blank" rel="noopener">cursor.com/help/customization/skills</a></li><li id="fonte-76" value="76"><span>Codex, skills (<code class="code">$skill-creator</code>, <code class="code">.agents/skills</code>, comandos):</span> <a href="https://developers.openai.com/codex/skills" target="_blank" rel="noopener">developers.openai.com/codex/skills</a></li><li id="fonte-77" value="77"><span>Codex, AGENTS.md:</span> <a href="https://developers.openai.com/codex/guides/agents-md" target="_blank" rel="noopener">developers.openai.com/codex/guides/agents-md</a></li><li id="fonte-78" value="78"><span>Codex, custom prompts (obsoletos):</span> <a href="https://developers.openai.com/codex/custom-prompts" target="_blank" rel="noopener">developers.openai.com/codex/custom-prompts</a></li><li id="fonte-79" value="79"><span>Gemini CLI, GEMINI.md e <code class="code">context.fileName</code>:</span> <a href="https://geminicli.com/docs/cli/gemini-md/" target="_blank" rel="noopener">geminicli.com/docs/cli/gemini-md/</a></li><li id="fonte-80" value="80"><span>Gemini CLI, comandos personalizados (<code class="code">.toml</code>):</span> <a href="https://geminicli.com/docs/cli/custom-commands/" target="_blank" rel="noopener">geminicli.com/docs/cli/custom-commands/</a></li><li id="fonte-81" value="81"><span>Antigravity, regras (AGENTS.md, GEMINI.md, regra versus skill):</span> <a href="https://antigravity.google/docs/rules" target="_blank" rel="noopener">antigravity.google/docs/rules</a></li><li id="fonte-82" value="82"><span>Antigravity, skills:</span> <a href="https://antigravity.google/docs/skills" target="_blank" rel="noopener">antigravity.google/docs/skills</a></li><li id="fonte-83" value="83"><span>Antigravity, migração de workflows para skills:</span> <a href="https://antigravity.google/docs/migration/workflows-to-skills" target="_blank" rel="noopener">antigravity.google/docs/migration/workflows-to-skills</a></li><li id="fonte-84" value="84"><span>Gemini (app), criar e gerenciar habilidades:</span> <a href="https://support.google.com/gemini/answer/17094296?hl=pt-BR&amp;co=GENIE.Platform%3DDesktop" target="_blank" rel="noopener">support.google.com/gemini/answer/17094296?hl=pt-BR&amp;co=GENIE.…</a></li><li id="fonte-85" value="85"><span>Gemini (app), a transição dos Gems para habilidades (datas):</span> <a href="https://support.google.com/gemini/answer/18560919?hl=pt-BR" target="_blank" rel="noopener">support.google.com/gemini/answer/18560919?hl=pt-BR</a></li><li id="fonte-86" value="86"><span>Claude.ai, como criar skills personalizadas:</span> <a href="https://support.claude.com/en/articles/12512198-how-to-create-custom-skills" target="_blank" rel="noopener">support.claude.com/en/articles/12512198-how-to-create-custom…</a></li><li id="fonte-87" value="87"><span>Claude.ai, como usar skills:</span> <a href="https://support.claude.com/en/articles/12512180-use-skills-in-claude" target="_blank" rel="noopener">support.claude.com/en/articles/12512180-use-skills-in-claude</a></li><li id="fonte-88" value="88"><span>Grok Bot, skills e rotinas:</span> <a href="https://docs.x.ai/grok-bot/skills-routines-and-automations" target="_blank" rel="noopener">docs.x.ai/grok-bot/skills-routines-and-automations</a></li><li id="fonte-89" value="89"><span>Grok Build, skills:</span> <a href="https://docs.x.ai/build/features/skills-plugins-marketplaces" target="_blank" rel="noopener">docs.x.ai/build/features/skills-plugins-marketplaces</a></li><li id="fonte-90" value="90"><span>Grok Build, AGENTS.md:</span> <a href="https://docs.x.ai/build/features/project-rules" target="_blank" rel="noopener">docs.x.ai/build/features/project-rules</a></li><li id="fonte-91" value="91"><span>AGENTS.md, o formato:</span> <a href="https://agents.md/" target="_blank" rel="noopener">agents.md/</a></li></ol></div>
 </div>
     </div>
   </div>
