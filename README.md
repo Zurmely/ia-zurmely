@@ -12,7 +12,7 @@ Guia de IA em PT-BR, numa página só, pra uma amiga do Gabriel Zurmely que est�
 
 ```
 index.html            página inteira (âncoras: #inicio, #comparativo, #videos,
-                      #ferramentas, #comecando, #guia-*, #termos, #skills, #recursos, #fontes)
+                      #ferramentas, #comecando, #guia-*, #termos, #skills, #harness, #recursos, #fontes)
 assets/css/style.css  estilos (Fraunces + Inter do Google Fonts)
 assets/js/main.js     menu mobile, chips "O que você quer fazer?", bolinhas do carrossel,
                       filtro de recursos, copiar, abas, vídeos lite, reveal
