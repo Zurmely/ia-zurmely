@@ -22,7 +22,7 @@
   if ('IntersectionObserver' in window) {
     var links = {};
     $$('#menu a').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
-    var map = { inicio: 'inicio', comparativo: 'comparativo', ferramentas: 'comparativo', comecando: 'comecando', mcp: 'mcp', recursos: 'recursos' };
+    var map = { inicio: 'inicio', comparativo: 'comparativo', ferramentas: 'comparativo', comecando: 'comecando', termos: 'termos', recursos: 'recursos' };
     var io = new IntersectionObserver(function (es) {
       es.forEach(function (en) {
         if (!en.isIntersecting) return;
